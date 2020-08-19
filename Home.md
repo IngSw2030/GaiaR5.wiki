@@ -30,7 +30,7 @@ Rol:Controlador de calidad,Líder de calidad.
 
 ***
 
-* #### [Jairo Hernan Vengas García]()
+* #### [Jairo Hernan Vanegas García]()
 <p align="center">
   <img src="https://scontent.fclo9-1.fna.fbcdn.net/v/t1.0-9/40355785_123182668629494_1658704060338929664_n.jpg?_nc_cat=105&_nc_sid=09cbfe&_nc_ohc=OByGWMhPPqMAX9gPtmO&_nc_ht=scontent.fclo9-1.fna&oh=643a731ccf3c08bfa35d13d5413a3abf&oe=5F61A372" width="250" height="335">
 </p>
