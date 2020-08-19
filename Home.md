@@ -40,13 +40,14 @@ bio
 Rol:Subgerente general, Gerente de desarrollo de software, Líder de Backend
 ***
 
-* #### [Jenifer Medina yepes]()
+* #### [Jenifer Medina yepes](https://github.com/Jemeye)
 
 <p align="center">
- <img width="auto" height="250px" src="link">
+ <img width="auto" height="250px" src="https://imgur.com/18v2pRx">
 </p>
 
-bio
+Estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana con énfasis en Sistemas de información y gestión, y énfasis en formación pedagógica inicial. Soy una persona tradicionalista, amante a la cultura y al uso de la tecnología para resolver problemas, me gusta ser muy organizada y planificadora. 
+
 ###
 Rol:Gerente de Diseño de software
 ***
