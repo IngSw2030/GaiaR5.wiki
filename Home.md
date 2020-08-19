@@ -51,12 +51,18 @@ bio
 Rol:Gerente de Diseño de software
 ***
 
+***
+
 * #### [Juan Manuel Duarte López]()
 <p align="center">
- <img width="auto" height="250px" src="link">
+ <img width="auto" height="250px" src="https://i.imgur.com/3dNaYE2.jpg?1">
 </p>
 
-bio
+Estudiante de ingeniería de sistemas de la Pontificia Universidad Javeriana con estudios en ingeniería industrial.
+
+Apasionado por la tecnología y su ilimitado alcance. Ansioso por ver el potencial que nos ofrece el futuro.
+
+
 ###
 Rol: Administrador de la configuración
 ***
