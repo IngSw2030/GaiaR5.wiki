@@ -19,7 +19,10 @@
  <img width="auto" height="350px" src="link">
 </p>
 
-biografia breve
+Soy Estudiante de ingenieria de sistemas de la Pontificia Universidad Javeriana. 
+
+Siento afinidad por la inteligencia artificial. Me gustan las nuevas ideas, la creatividad y ver las cosas desde múltiples perspectivas.  
+
 ###
 Rol:Controlador de calidad,Líder de calidad.
 
