@@ -17,6 +17,7 @@
 
 <p align="center">
  <img width="auto" height="350px" src="link">
+ <img width="auto" height="350px" src="https://imgur.com/a/DF09yK1"> 
 </p>
 
 Soy Estudiante de ingenieria de sistemas de la Pontificia Universidad Javeriana. 
