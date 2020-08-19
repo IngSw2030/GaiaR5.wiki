@@ -142,13 +142,12 @@ Semilleros de universidades y colegios
 
 
 ***
-## Fuente de ingresos:
+## Fujo de ingresos:
 
-Principalmente la suscripción de otras plataformas y aplicaciones para que se promocionen a través de la nuestra. 
+¿cómo vamos a generar ingresos, por qué estarían dispuestos a pagar nuestros clientes, por qué merece la pena que se invierta en nuestro proyecto? publicidad, afiliación ¿cómo y en qué consiste?
+Publicidad paga a partir del acercamiento de empresas con la comunidad.
+Se vende dinero virtual para usar dentro de la app(promoción de marca, comprar skills , medallas entre otros)
 
-Por otro lado el pago único de los usuarios para obtener las versión pro sin anuncios y con más funcionalidades de la aplicación.
-
-Micropagos por artículos de personalización del avatar del usuario (Opcional).
 
 ***
 ## Estructura de costos:
