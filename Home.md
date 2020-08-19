@@ -20,6 +20,7 @@
 </p>
 
 biografia breve
+###
 Rol:Controlador de calidad,Líder de calidad.
 
 ***
@@ -30,6 +31,7 @@ Rol:Controlador de calidad,Líder de calidad.
 </p>
 
 bio
+###
 Rol:Subgerente general, Gerente de desarrollo de software, Líder de Backend
 ***
 
@@ -40,6 +42,7 @@ Rol:Subgerente general, Gerente de desarrollo de software, Líder de Backend
 </p>
 
 bio
+###
 Rol:Gerente de Diseño de software
 ***
 
@@ -49,6 +52,7 @@ Rol:Gerente de Diseño de software
 </p>
 
 bio
+###
 Rol: Administrador de la configuración
 ***
 
