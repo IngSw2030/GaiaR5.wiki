@@ -58,6 +58,7 @@ Rol: Administrador de la configuración
 Estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana con énfasis en sistemas de información y gestión,  además de como complemento énfasis en Arquitecturas y Construcción de software.
 
 Me apasionan los temas relacionados con la administración,  gerencia y gestión de software enfocados en la personalización de la información dentro de ambientes nómadas , que  manejen alto flujo de datos y necesiten integrar bases que los proporcionen.
+###
 Rol:Gerente general y Lider de Frontend
 
 ***
