@@ -16,7 +16,7 @@
 * #### [Andrés David Gómez Bautista]()
 
 <p align="center">
- <img width="auto" height="350px" src="[img]https://i.imgur.com/ZeRBCXe.jpg[/img]">
+ <img width="auto" height="350px" src="https://i.imgur.com/ZeRBCXe.jpg">
 </p>
 
 Soy Estudiante de ingenieria de sistemas de la Pontificia Universidad Javeriana. 
