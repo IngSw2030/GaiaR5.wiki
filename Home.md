@@ -58,6 +58,11 @@ Rol: Administrador de la configuración
 
 
 * #### [Sandra Isabel Chavez Alcalde](https://github.com/SandraIsabelChavezAlcalde)
+<p align="center">
+  <img src="https://i.imgur.com/QlUfrDo.jpg" width="250" height="335">
+</p>
+
+
 
 Estudiante de ingeniería de sistemas en la Pontificia Universidad Javeriana con énfasis en sistemas de información y gestión,  además de como complemento énfasis en Arquitecturas y Construcción de software.
 
