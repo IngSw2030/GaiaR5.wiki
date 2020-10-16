@@ -1,3 +1,13 @@
+## Prototipo GaiaR5
+
+
+***
+#Inicio de Aplicación
+<a href="https://imgur.com/SLKZYdM"><img src="https://i.imgur.com/SLKZYdM.png" title="source: imgur.com" /></a>
+# Login
+<a href="https://imgur.com/ZWVc7VM"><img src="https://i.imgur.com/ZWVc7VM.png" title="source: imgur.com" /></a>
+#Registro
+<a href="https://imgur.com/LdXdZFK"><img src="https://i.imgur.com/LdXdZFK.png" title="source: imgur.com" /></a>
 #Buscar Centro de Acopio 
 <a href="https://imgur.com/xzSxQ8P"><img src="https://i.imgur.com/xzSxQ8P.png" title="source: imgur.com" /></a>
 #Resultados Centro de acopio por residuos
