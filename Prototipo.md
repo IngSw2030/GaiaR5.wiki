@@ -1,10 +1,10 @@
-##Buscar Centro de Acopio 
+#Buscar Centro de Acopio 
 <a href="https://imgur.com/xzSxQ8P"><img src="https://i.imgur.com/xzSxQ8P.png" title="source: imgur.com" /></a>
-##Resultados Centro de acopio por residuos
+#Resultados Centro de acopio por residuos
 <a href="https://imgur.com/rLQewBg"><img src="https://i.imgur.com/rLQewBg.png" title="source: imgur.com" /></a>
-##Detalles Centro de Acopio
+#Detalles Centro de Acopio
 <a href="https://imgur.com/VFe17tb"><img src="https://i.imgur.com/VFe17tb.png" title="source: imgur.com" /></a>
-##Ruta a Centro de acopio
+#Ruta a Centro de acopio
 <a href="https://imgur.com/wPSZfYk"><img src="https://i.imgur.com/wPSZfYk.png" title="source: imgur.com" /></a>
-##Historial de Semillas
+#Historial de Semillas
 <a href="https://imgur.com/YBBAB9p"><img src="https://i.imgur.com/YBBAB9p.png" title="source: imgur.com" /></a>
