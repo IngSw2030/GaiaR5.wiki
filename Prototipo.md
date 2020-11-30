@@ -1,5 +1,8 @@
 ## Prototipo GaiaR5
-
+***
+# Diagrama de Navegabilidad
+<a href="https://imgur.com/W1Yo9Z6"><img src="https://i.imgur.com/W1Yo9Z6.png" title="source: imgur.com" /></a>
+***
 
 ***
 # Inicio de Aplicación
