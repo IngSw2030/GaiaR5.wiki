@@ -20,3 +20,7 @@
 # Diagrama de Secuencia Ver Perfil
 <a href="https://imgur.com/xqPBCNp"><img src="https://i.imgur.com/xqPBCNp.png" title="source: imgur.com" /></a>
 ***
+# Diagrama de Persistencia
+<a href="https://imgur.com/L16YGuF"><img src="https://i.imgur.com/L16YGuF.png" title="source: imgur.com" /></a>
+***
+
